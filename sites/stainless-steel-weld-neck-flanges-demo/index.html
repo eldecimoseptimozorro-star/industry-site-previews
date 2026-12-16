@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="preview-revision" content="5efcdf18eb83c811">
+<meta name="robots" content="noindex">
+<title>Weld Neck Flange Demo | Stainless Steel Weld Neck Flanges</title>
+<meta name="description" content="Compare stainless steel weld neck flange configurations by pressure class, facing and material grade, then prepare an inquiry that states size, bore and certificate requirements.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+body.precision{--bg:#f5f6f8;--panel:#ffffff;--ink:#10151c;--muted:#566070;--line:#d9dee6;--accent:#1d4ed8;--accentInk:#ffffff;--soft:#e8eefc;--hero:#0f1b33;--heroInk:#f3f6fc;--heroAccent:#9db8ff}
+body.heavy{--bg:#15181b;--panel:#1d2125;--ink:#ecebe6;--muted:#a3a79f;--line:#32383e;--accent:#e2a31a;--accentInk:#17140c;--soft:#2a2618;--hero:#0d0f11;--heroInk:#f4f1e8;--heroAccent:#e2a31a}
+body.clean{--bg:#fafcfb;--panel:#ffffff;--ink:#11211b;--muted:#51655c;--line:#d5e2dc;--accent:#0a7556;--accentInk:#ffffff;--soft:#e3f3ec;--hero:#eaf4ef;--heroInk:#11211b;--heroAccent:#0a7556}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,6vw,3.2rem)}
+h2{font-size:clamp(1.3rem,3.6vw,1.9rem)}
+h3{font-size:1.05rem}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accentInk);padding:.5rem 1rem;z-index:20}
+.skip:focus{left:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+main{display:block;outline:0;min-height:60vh}
+.demoBar{background:var(--ink);color:var(--bg);font-size:.78rem;letter-spacing:.04em;text-align:center;padding:.4rem 1rem}
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;text-decoration:none;font-size:1.05rem}
+.brand i{width:14px;height:14px;background:var(--accent);display:inline-block;transform:rotate(45deg)}
+.menuBtn{display:none;font:inherit;background:none;border:1px solid var(--line);color:inherit;padding:.4rem .8rem;border-radius:6px;cursor:pointer}
+#nav{display:flex;align-items:center;gap:1.4rem;font-size:.95rem}
+#nav a{text-decoration:none;padding:.3rem 0;border-bottom:2px solid transparent}
+#nav a[aria-current="page"]{border-color:var(--accent)}
+#nav a.cta{background:var(--accent);color:var(--accentInk);padding:.5rem .9rem;border-radius:6px;border:0;font-weight:600}
+@media(max-width:760px){
+ .menuBtn{display:inline-block}
+ #nav{display:none;flex-direction:column;align-items:stretch;gap:0;width:100%;padding:0 0 .8rem}
+ #nav.open{display:flex}
+ #nav a{padding:.75rem 0;border-bottom:1px solid var(--line)}
+ #nav a.cta{margin-top:.8rem;text-align:center;padding:.75rem}
+}
+.btn{display:inline-block;font:inherit;font-weight:600;background:var(--accent);color:var(--accentInk);border:1px solid var(--accent);padding:.7rem 1.1rem;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.8rem}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+.hero{background:var(--hero);color:var(--heroInk)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding-top:3.5rem;padding-bottom:3.5rem}
+.hero .lead{color:inherit;opacity:.85}
+.hero .eyebrow{color:var(--heroAccent)}
+.hero .btn.ghost{color:inherit;border-color:currentColor}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.plate{margin:0;border:1px solid rgba(128,128,128,.45);border-radius:10px;padding:1.3rem;background:rgba(128,128,128,.12)}
+.plate figcaption,.visual figcaption{font-size:.75rem;opacity:.75;margin-top:.8rem}
+.plate ol{list-style:none;margin:0;padding:0;counter-reset:pt}
+.plate li{counter-increment:pt;display:flex;gap:.8rem;padding:.75rem 0;border-top:1px solid rgba(128,128,128,.35)}
+.plate li:first-child{border-top:0}
+.plate li::before{content:counter(pt,decimal-leading-zero);font-variant-numeric:tabular-nums;color:var(--heroAccent);font-weight:700}
+.plate .cap{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:.4rem}
+.visual{margin:0}
+.visual img{border-radius:10px;width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:2.4rem;padding-bottom:2.4rem;gap:1.6rem}}
+section.block{padding:3rem 0;border-top:1px solid var(--line)}
+.page section.block{padding:2.2rem 0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.head a{font-size:.92rem;color:var(--accent);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:var(--panel);padding:.6rem .9rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem}
+.chip small{color:var(--muted);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;gap:.5rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.1rem;text-decoration:none;min-width:0}
+a.card:hover{border-color:var(--accent)}
+.card strong{font-size:1.05rem;line-height:1.3}
+.card small{color:var(--muted);font-size:.9rem}
+.card .more{margin-top:auto;color:var(--accent);font-weight:600;font-size:.9rem;padding-top:.4rem}
+.tag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:.35rem}
+.badge{font-size:.76rem;background:var(--soft);border-radius:4px;padding:.15rem .45rem;align-self:flex-start}
+.badge.pending{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
+.tbc{color:var(--muted);font-style:italic}
+.crumb{font-size:.88rem;color:var(--muted);margin:1.6rem 0 1rem;overflow-wrap:anywhere}
+.crumb a{color:var(--accent)}
+.page{padding-bottom:3.5rem}
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-end;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem;margin:1.2rem 0}
+.fld{display:flex;flex-direction:column;gap:.3rem;font-size:.82rem;font-weight:600;color:var(--muted);min-width:0;flex:1 1 150px}
+.fld.grow{flex:2 1 240px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.6rem .7rem;width:100%;min-width:0}
+textarea{resize:vertical}
+.count{font-size:.9rem;color:var(--muted);margin:.2rem 0 1rem}
+.empty{border:1px dashed var(--line);border-radius:10px;padding:2rem;text-align:center;color:var(--muted)}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.two>*{min-width:0}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.tableWrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:.7rem .9rem;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+tr:first-child th,tr:first-child td{border-top:0}
+th{width:42%;color:var(--muted);font-weight:600}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.2rem}
+.panel+.panel{margin-top:1rem}
+ul.plain{margin:0;padding-left:1.1rem}
+ul.plain li{margin:.3rem 0}
+.note{font-size:.85rem;color:var(--muted)}
+.status{font-size:.9rem;font-weight:600;margin:0;min-height:1.4em}
+form.rfq{display:grid;gap:.9rem}
+form.rfq .row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+@media(max-width:520px){form.rfq .row{grid-template-columns:1fr}}
+.map{border:1px dashed var(--muted);border-radius:10px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;color:var(--muted);font-size:.9rem;background:repeating-linear-gradient(45deg,transparent,transparent 12px,rgba(128,128,128,.08) 12px,rgba(128,128,128,.08) 24px)}
+.article{max-width:70ch}
+.article h2{margin-top:1.6em}
+.band{background:var(--soft);border-radius:12px;padding:1.6rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.band p{margin:0;max-width:52ch}
+footer.site{border-top:1px solid var(--line);margin-top:2rem;padding:2rem 0 3rem;font-size:.9rem;color:var(--muted)}
+footer.site .cols{display:flex;flex-wrap:wrap;gap:1.2rem 2.4rem;justify-content:space-between}
+footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+footer.site a{color:var(--ink)}
+details.demoInfo{margin-top:1.2rem;border:1px solid var(--line);border-radius:8px;padding:.7rem 1rem}
+details.demoInfo summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details.demoInfo dl{margin:.8rem 0 0;display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem}
+details.demoInfo dt{font-weight:600}
+details.demoInfo dd{margin:0;overflow-wrap:anywhere}
+.recs{counter-reset:r}
+.recs .panel h2::before{counter-increment:r;content:counter(r) ". ";color:var(--accent)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app"></div>
+<script id="siteData" type="application/json">{"meta": {"slug": "stainless-steel-weld-neck-flanges-demo", "demoLabel": "Default category demo · concept content · not a customer website", "source": "Default example (prebuilt from the site kit)", "version": "20261215T152843Z-5efcdf18"}, "theme": "precision", "brand": "Weld Neck Flange Demo", "category": "Stainless Steel Weld Neck Flanges", "kicker": "ASME B16.5 forged flanges", "headline": "Specify a weld neck flange the fabricator can weld without a query", "intro": "Compare stainless steel weld neck flange configurations by pressure class, facing and material grade, then prepare an inquiry that states size, bore and certificate requirements.", "hero": {"pointsTitle": "Four decisions before you ask for a price", "points": ["Pressure class taken from the line rating, not from the pipe size", "Bore matched to the pipe schedule so the butt weld is flush", "Facing matched to the mating flange and the gasket type", "Material grade chosen for the process fluid and the welding procedure"], "caption": "Selection summary · concept demo, not a product photograph"}, "selector": {"by": "class", "title": "Start with the pressure class", "text": "The class fixes the flange thickness, bolt circle and bolting. Pick the class your line is rated for, then compare facing and material."}, "featuredTitle": "Demo configurations", "productsIntro": "Four demonstration configurations of stainless steel weld neck flanges. Filter by pressure class, facing or material, then open a configuration for its specification table.", "specNote": "Standard scope is quoted from the named standard. Supplier-specific values are marked \"To be confirmed\" because this demo is not tied to a manufacturer.", "inquiryUnit": "pcs", "filters": [{"key": "class", "label": "Pressure class"}, {"key": "facing", "label": "Facing"}, {"key": "material", "label": "Material"}], "categories": [{"id": "general-service", "name": "Class 150–300 general service", "blurb": "Utility and process lines where a raised or flat face with a soft or spiral wound gasket is used."}, {"id": "high-pressure", "name": "Class 600 and above", "blurb": "Higher pressure lines where the thicker hub and a ring joint or raised face are specified."}], "products": [{"id": "wn-rf-150-304l", "name": "Class 150 Raised Face Weld Neck Flange, 304/304L", "category": "general-service", "summary": "A general-service configuration for low-pressure stainless lines welded to schedule pipe.", "attrs": {"class": "Class 150", "facing": "Raised face (RF)", "material": "304/304L"}, "specs": [["Dimensional standard", "ASME B16.5"], ["Standard size scope", "NPS 1/2 to NPS 24"], ["Material specification", "ASTM A182 F304 / F304L"], ["Raised face height", "2 mm (1/16 in) for Class 150 and 300"], ["Bore", "To match the pipe schedule stated in the order"], ["Supplier stock range", ""], ["Inspection document", ""], ["Lead time", ""]], "applications": ["Water, air and utility lines in stainless pipe", "Low-pressure process lines where chloride exposure is limited", "Equipment nozzles rated Class 150"]}, {"id": "wn-rf-300-316l", "name": "Class 300 Raised Face Weld Neck Flange, 316/316L", "category": "general-service", "summary": "A molybdenum-bearing grade and a heavier class for process lines with chlorides or higher pressure.", "attrs": {"class": "Class 300", "facing": "Raised face (RF)", "material": "316/316L"}, "specs": [["Dimensional standard", "ASME B16.5"], ["Standard size scope", "NPS 1/2 to NPS 24"], ["Material specification", "ASTM A182 F316 / F316L"], ["Raised face height", "2 mm (1/16 in) for Class 150 and 300"], ["Bore", "To match the pipe schedule stated in the order"], ["Supplier stock range", ""], ["Inspection document", ""], ["Lead time", ""]], "applications": ["Chemical process lines", "Coastal or wash-down areas where chlorides are present", "Steam and condensate lines within the class rating"]}, {"id": "wn-rtj-600-316l", "name": "Class 600 Ring Joint Weld Neck Flange, 316/316L", "category": "high-pressure", "summary": "A ring-type joint facing for higher pressure lines sealed with a metal ring gasket.", "attrs": {"class": "Class 600", "facing": "Ring-type joint (RTJ)", "material": "316/316L"}, "specs": [["Dimensional standard", "ASME B16.5"], ["Standard size scope", "NPS 1/2 to NPS 24"], ["Material specification", "ASTM A182 F316 / F316L"], ["Gasket", "Metal ring joint gasket to ASME B16.20; state the ring number"], ["Bore", "To match the pipe schedule stated in the order"], ["Groove hardness requirement", ""], ["Supplier stock range", ""], ["Inspection document", ""], ["Lead time", ""]], "applications": ["High-pressure process lines", "Hydrocarbon service where ring joints are specified", "Lines with pressure or temperature cycling"]}, {"id": "wn-ff-150-316l", "name": "Class 150 Flat Face Weld Neck Flange, 316/316L", "category": "general-service", "summary": "A flat face for bolting to flat-faced equipment, where a raised face could overstress the mating flange.", "attrs": {"class": "Class 150", "facing": "Flat face (FF)", "material": "316/316L"}, "specs": [["Dimensional standard", "ASME B16.5"], ["Standard size scope", "NPS 1/2 to NPS 24"], ["Material specification", "ASTM A182 F316 / F316L"], ["Gasket", "Full-face gasket; state material and thickness"], ["Bore", "To match the pipe schedule stated in the order"], ["Supplier stock range", ""], ["Inspection document", ""], ["Lead time", ""]], "applications": ["Connections to cast iron or non-metallic flat-faced flanges", "Pump and valve connections supplied with flat faces", "Low-pressure tank nozzles"]}], "inquiryFields": [{"key": "size", "label": "Nominal size (NPS or DN)", "placeholder": "e.g. NPS 4"}, {"key": "bore", "label": "Pipe schedule or bore", "placeholder": "e.g. Sch 40S"}, {"key": "finish", "label": "Facing finish or ring number", "placeholder": "e.g. serrated finish, or R37"}, {"key": "docs", "label": "Certificate required", "placeholder": "e.g. EN 10204 3.1"}], "applications": [{"title": "General stainless process piping", "text": "Class 150 raised face in 304/304L", "product": "wn-rf-150-304l"}, {"title": "Chloride-bearing process lines", "text": "Class 300 raised face in 316/316L", "product": "wn-rf-300-316l"}, {"title": "High-pressure lines with metal ring gaskets", "text": "Class 600 ring joint", "product": "wn-rtj-600-316l"}, {"title": "Connections to flat-faced equipment", "text": "Class 150 flat face", "product": "wn-ff-150-316l"}], "company": {"about": ["This is a category demonstration and no manufacturer has been named. The company, factory and certificate sections show how the page is organised; they do not describe a real supplier.", "When a company is supplied, this section is written from its verified profile, and unverified items stay marked as pending."], "capabilities": [{"title": "Forging and heat treatment", "text": "", "status": "pending"}, {"title": "Machining and facing", "text": "", "status": "pending"}, {"title": "Inspection and testing", "text": "", "status": "pending"}], "certificates": []}, "contact": {"company": "Weld Neck Flange Demo", "email": "", "phone": "", "address": "", "hours": "", "note": "No sales contact is published in this demo. Contact details are added only after the company has supplied and approved them."}, "articles": [{"slug": "how-to-specify-a-weld-neck-flange", "kind": "Selection guide", "title": "How to specify a stainless steel weld neck flange", "summary": "The six items a supplier needs before a weld neck flange can be quoted without a technical query.", "related": ["wn-rf-150-304l", "wn-rf-300-316l"], "body": ["A weld neck flange is butt-welded to the pipe through a tapered hub, so the order has to describe both the flange and the pipe it joins. An inquiry that gives only a size and a class usually comes back with questions.", {"h": "State the standard, size and class"}, "Name the dimensional standard first. ASME B16.5 covers pipe flanges from NPS 1/2 to NPS 24 in classes 150, 300, 400, 600, 900, 1500 and 2500. Larger sizes fall under ASME B16.47. The class comes from the line's design pressure and temperature, and the allowable pressure at a given class depends on the material group.", {"h": "Give the bore"}, "The flange bore should match the inside diameter of the pipe so that the weld is flush and the flow path is smooth. State the pipe schedule, for example Sch 10S or Sch 40S, or give the bore diameter directly.", {"h": "Name the facing and the material"}, "State raised face, flat face or ring-type joint, and for ring joints give the ring number. For material, give the specification and grade, such as ASTM A182 F316/F316L, and say whether dual certification is required.", {"h": "List the documents"}, "Say which inspection document you need, for example an EN 10204 3.1 certificate, and any additional tests. Requirements added after the order is placed are a common cause of delay."]}, {"slug": "rf-ff-or-rtj-choosing-a-flange-facing", "kind": "Selection guide", "title": "Raised face, flat face or ring joint: choosing a flange facing", "summary": "How the mating flange, the gasket and the pressure class decide which facing to order.", "related": ["wn-rf-300-316l", "wn-rtj-600-316l", "wn-ff-150-316l"], "body": ["The facing is the surface that compresses the gasket. Both flanges in a joint should normally have the same facing, so the first thing to check is what the flange will be bolted to.", {"h": "Raised face"}, "A raised face concentrates the bolt load on a smaller gasket area. Under ASME B16.5 the raised face is 2 mm (1/16 in) high for Class 150 and 300 and 7 mm (1/4 in) high for Class 400 and above. It is used with flat ring gaskets and spiral wound gaskets.", {"h": "Flat face"}, "A flat face seals across the full face with a full-face gasket. It is specified when the mating flange is flat faced, as is common on cast iron and non-metallic equipment, where bolting a raised face against it could crack or distort the mating flange.", {"h": "Ring-type joint"}, "A ring-type joint has a machined groove that holds a metal ring gasket. It is chosen for higher pressure classes and severe service. The order must give the ring number so that the groove and the gasket match."]}, {"slug": "304l-vs-316l-for-stainless-flanges", "kind": "Application note", "title": "304/304L or 316/316L: which grade for a stainless flange", "summary": "What molybdenum and low carbon change, and why the flange grade should follow the pipe grade.", "related": ["wn-rf-150-304l", "wn-rf-300-316l"], "body": ["The flange is welded to the pipe and sees the same fluid, so in most piping specifications the flange grade follows the pipe grade. The choice is therefore usually made once, for the whole line.", {"h": "What 316 adds"}, "Grades 316 and 316L contain molybdenum, typically 2 to 3 percent, which improves resistance to pitting and crevice corrosion in chloride-bearing environments. Grades 304 and 304L do not contain it and are used where chloride exposure is limited.", {"h": "What the L means"}, "The L grades limit carbon to 0.03 percent maximum. Lower carbon reduces the risk of sensitisation in the heat-affected zone of a weld, which matters for a flange that is always welded.", {"h": "Dual-certified material"}, "Forgings are often supplied dual certified, for example F316/F316L, meaning the material meets the chemistry of the low-carbon grade and the strength of the standard grade. If you need dual certification, state it in the order. Pressure ratings at a given class differ between material groups, so check the rating table for the grade you are designing to."]}, {"slug": "what-to-check-on-a-flange-purchase-order", "kind": "Purchasing guide", "title": "What to check on a flange purchase order", "summary": "A short checklist for buyers covering the description, documents, marking and the items that go with the flange.", "related": ["wn-rtj-600-316l", "wn-ff-150-316l"], "body": ["Most problems with flange orders come from an incomplete description rather than from the product. Checking a few points before the order is released avoids rework at the fabrication shop.", {"h": "The description line"}, "A complete line reads in a fixed order: type, size, class, facing, bore or schedule, dimensional standard and material grade. Confirm that every item is present for each line of the order.", {"h": "Documents and marking"}, "State the inspection document required and whether heat numbers must be traceable from the certificate to the marking on the flange. Ask the supplier to confirm, before production, which tests are included.", {"h": "Gaskets and bolting"}, "Flanges are normally ordered separately from gaskets and stud bolts. Metallic gaskets are covered by ASME B16.20 and non-metallic flat gaskets by ASME B16.21. Check that the gasket type suits the facing and that bolting material is specified for the same service.", {"h": "Packing"}, "Ask for the facing to be protected during transport. A scratched sealing face or a damaged ring groove is a frequent reason for rejection at receiving inspection."]}], "sources": [{"label": "ASME B16.5 (scope, classes and raised face heights)"}, {"label": "ASTM A182 (forged stainless flange grades)"}, {"label": "ASME B16.20 and B16.21 (gaskets)"}], "pending": ["Supplier identity and profile", "Stock range, lead time and inspection documents", "Factory photographs and certificates", "Sales contact details and address"]}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('siteData').textContent);
+var app=document.getElementById('app');
+var M=D.meta||{}, P=D.products||[], F=D.filters||[], C=D.categories||[], A=D.articles||[];
+var CO=D.company||{}, CT=D.contact||{}, IF=D.inquiryFields||[];
+var TBC='To be confirmed';
+document.body.className=D.theme||'precision';
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function blank(v){return v===null||v===undefined||String(v).trim()==='';}
+function val(v){return blank(v)?'<span class="tbc">'+TBC+'</span>':esc(v);}
+function prod(id){return P.find(function(p){return p.id===id;})||null;}
+function catName(id){var c=C.find(function(x){return x.id===id;});return c?c.name:'';}
+function attr(p,k){var v=(p.attrs||{})[k];return blank(v)?'':String(v);}
+function uniq(k){var seen=[];P.forEach(function(p){var v=attr(p,k);if(v&&seen.indexOf(v)<0)seen.push(v);});return seen;}
+function href(path,params){var q=[];Object.keys(params||{}).forEach(function(k){if(!blank(params[k]))q.push(encodeURIComponent(k)+'='+encodeURIComponent(params[k]));});return '#/'+path+(q.length?'?'+q.join('&'):'');}
+function parse(){var h=location.hash.replace(/^#\/?/,'');var i=h.indexOf('?');var path=i<0?h:h.slice(0,i),qs=i<0?'':h.slice(i+1);var q={};qs.split('&').forEach(function(kv){if(!kv)return;var j=kv.indexOf('=');try{q[decodeURIComponent(j<0?kv:kv.slice(0,j))]=decodeURIComponent((j<0?'':kv.slice(j+1)).replace(/\+/g,' '));}catch(e){}});var seg=path.split('/').filter(Boolean).map(function(s){try{return decodeURIComponent(s);}catch(e){return s;}});return {seg:seg,q:q};}
+function paras(list){return (list||[]).map(function(b){return (b&&typeof b==='object'&&b.h)?'<h2>'+esc(b.h)+'</h2>':'<p>'+esc(b)+'</p>';}).join('');}
+
+var LAUNCH=D.launch&&D.launch.length?D.launch:[
+ {title:'Assets and licensing',items:['Replace every concept illustration with photographs or drawings the company owns or has written permission to publish.','Keep a record of the licence or consent for each image, logo, certificate scan and customer name shown on the site.','Remove any specification, certificate or customer reference that cannot be traced to a current document.']},
+ {title:'Domain and SSL',items:['Register the production domain in the company\'s own account and enable automatic renewal.','Serve the whole site over HTTPS with a valid certificate and redirect HTTP and non-canonical hosts to one address.','Set up a business mailbox on the same domain for inquiry replies.']},
+ {title:'Technical SEO and GEO',items:['Give every page a unique title, description and canonical URL, and publish an XML sitemap and robots.txt.','Add structured data for the organisation, products and articles using only verified facts.','Write product and article copy that answers buyer questions directly so that search engines and AI assistants can quote it accurately.','Submit the site in Google Search Console and Bing Webmaster Tools. Indexing and ranking are not guaranteed by this preview.']},
+ {title:'Form notifications and data compliance',items:['Connect the inquiry form to a monitored mailbox or CRM and test delivery end to end before launch.','Publish a privacy notice stating what inquiry data is collected, why, how long it is kept and how to request deletion.','Add consent wording and spam protection appropriate to the markets served, for example GDPR for EU buyers.']},
+ {title:'Analytics',items:['Install an analytics tool with consent handling and define inquiry submission as the primary conversion.','Track product views, filter use and inquiry starts so that weak pages can be identified.']},
+ {title:'Post-launch review',items:['Review inquiries, search queries and page performance 30 and 90 days after launch.','Update specifications, certificates and articles when products or standards change.','Re-test the inquiry form and mobile layout after every content release.']}
+];
+
+function header(active){
+ var links=[['','Home','home'],['products','Products','products'],['about','About','about'],['articles','Articles','articles'],['contact','Contact','contact']];
+ return '<div class="demoBar">'+esc(M.demoLabel||'Concept demo · not a live commercial website')+'</div>'+
+ '<header class="top"><div class="wrap"><a class="brand" href="#/"><i aria-hidden="true"></i>'+esc(D.brand)+'</a>'+
+ '<button type="button" class="menuBtn" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>'+
+ '<nav id="nav" aria-label="Main">'+links.map(function(l){return '<a href="#/'+l[0]+'"'+(active===l[2]?' aria-current="page"':'')+'>'+l[1]+'</a>';}).join('')+
+ '<a class="cta" href="#/contact">Request a quote</a></nav></div></header>';
+}
+function footer(){
+ var src=(D.sources||[]).map(function(s){return s.url?'<a href="'+esc(s.url)+'" rel="noopener noreferrer" target="_blank">'+esc(s.label||s.url)+'</a>':esc(s.label);}).join('; ');
+ var pend=(D.pending||[]).map(esc).join('; ');
+ return '<footer class="site"><div class="wrap"><div class="cols"><div><strong style="color:var(--ink)">'+esc(D.brand)+'</strong><br>'+esc(D.category)+'</div>'+
+ '<nav aria-label="Footer"><a href="#/products">Products</a><a href="#/about">About</a><a href="#/articles">Articles</a><a href="#/contact">Contact</a><a href="#/launch" data-launch>Launch Recommendations</a></nav></div>'+
+ '<details class="demoInfo"><summary>About this preview</summary><dl>'+
+ '<dt>Status</dt><dd>'+esc(M.demoLabel||'Concept demo')+'</dd>'+
+ '<dt>Version</dt><dd id="previewVersion">'+esc(M.version||'')+'</dd>'+
+ (M.source?'<dt>Origin</dt><dd>'+esc(M.source)+'</dd>':'')+
+ (src?'<dt>Sources</dt><dd>'+src+'</dd>':'')+
+ (pend?'<dt>To be verified</dt><dd>'+pend+'</dd>':'')+
+ '</dl></details></div></footer>';
+}
+function card(p){
+ var badges=F.map(function(f){var v=attr(p,f.key);return v?'<span class="badge">'+esc(v)+'</span>':'';}).join('');
+ return '<a class="card" data-id="'+esc(p.id)+'" href="'+href('product/'+encodeURIComponent(p.id))+'">'+(catName(p.category)?'<span class="tag">'+esc(catName(p.category))+'</span>':'')+
+ '<strong>'+esc(p.name)+'</strong><small>'+esc(p.summary)+'</small><span class="badges">'+badges+'</span><span class="more">View specifications →</span></a>';
+}
+function articleCard(a){return '<a class="card" href="'+href('article/'+encodeURIComponent(a.slug))+'"><span class="tag">'+esc(a.kind||'Guide')+'</span><strong>'+esc(a.title)+'</strong><small>'+esc(a.summary)+'</small><span class="more">Read article →</span></a>';}
+
+function viewHome(){
+ var H=D.hero||{}, S=D.selector||{};
+ var visual=H.image
+  ?'<figure class="visual"><img src="'+esc(H.image)+'" alt="'+esc(H.alt||D.category)+'"><figcaption>'+esc(H.caption||'Concept illustration')+'</figcaption></figure>'
+  :'<figure class="plate"><div class="cap">'+esc(H.pointsTitle||'What to decide first')+'</div><ol>'+(H.points||[]).map(function(x){return '<li><span>'+esc(x)+'</span></li>';}).join('')+'</ol><figcaption>'+esc(H.caption||'Selection summary · concept demo, not a product photograph')+'</figcaption></figure>';
+ var sel='';
+ if(S.by&&uniq(S.by).length){
+  sel='<section class="block"><div class="wrap"><div class="head"><h2>'+esc(S.title||'Start your selection')+'</h2></div>'+(S.text?'<p class="lead">'+esc(S.text)+'</p>':'')+
+  '<div class="chips" id="selector">'+uniq(S.by).map(function(v){var n=P.filter(function(p){return attr(p,S.by)===v;}).length;var o={};o['a.'+S.by]=v;return '<a class="chip" href="'+href('products',o)+'">'+esc(v)+' <small>'+n+'</small></a>';}).join('')+'</div></div></section>';
+ }
+ var cats=C.length?'<section class="block"><div class="wrap"><div class="head"><h2>Product categories</h2><a href="#/products">All products →</a></div><div class="grid" id="categories">'+C.map(function(c){var n=P.filter(function(p){return p.category===c.id;}).length;return '<a class="card" href="'+href('products',{cat:c.id})+'"><span class="tag">'+n+' configuration'+(n===1?'':'s')+'</span><strong>'+esc(c.name)+'</strong><small>'+esc(c.blurb||'')+'</small><span class="more">Browse category →</span></a>';}).join('')+'</div></div></section>':'';
+ var about=CO.about&&CO.about.length?esc(CO.about[0]):'Company profile to be provided.';
+ return header('home')+'<main id="main" tabindex="-1">'+
+ '<section class="hero"><div class="wrap"><div><div class="eyebrow">'+esc(D.kicker||D.category)+'</div><h1>'+esc(D.headline)+'</h1><p class="lead">'+esc(D.intro)+'</p>'+
+ '<div class="actions"><a class="btn" href="#/products">Explore products</a><a class="btn ghost" href="#/contact">Request a quote</a></div></div>'+visual+'</div></section>'+
+ sel+cats+
+ '<section class="block"><div class="wrap"><div class="head"><h2>'+esc(D.featuredTitle||'Configurations')+'</h2><a href="#/products">Search and filter →</a></div><div class="grid">'+P.slice(0,6).map(card).join('')+'</div></div></section>'+
+ '<section class="block"><div class="wrap two"><div><div class="eyebrow">Company</div><h2>About '+esc(D.brand)+'</h2><p class="lead">'+about+'</p><a class="btn ghost" href="#/about">Company, factory and certificates</a></div>'+
+ '<div class="panel"><h3>Applications</h3><ul class="plain">'+(D.applications||[]).map(function(a){return '<li>'+(a.product&&prod(a.product)?'<a href="'+href('product/'+encodeURIComponent(a.product))+'">'+esc(a.title)+'</a>':esc(a.title))+(a.text?' — <span class="note">'+esc(a.text)+'</span>':'')+'</li>';}).join('')+'</ul></div></div></section>'+
+ (A.length?'<section class="block"><div class="wrap"><div class="head"><h2>Buying guides</h2><a href="#/articles">All articles →</a></div><div class="grid">'+A.slice(0,3).map(articleCard).join('')+'</div></div></section>':'')+
+ '<section class="block"><div class="wrap"><div class="band"><p><strong>Ready to specify?</strong> Prepare an inquiry draft with the product, quantity and key specifications.</p><a class="btn" href="#/contact">Request a quote</a></div></div></section>'+
+ '</main>'+footer();
+}
+
+function viewProducts(q){
+ return header('products')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / Products</p><h1>Products</h1><p class="lead">'+esc(D.productsIntro||('Search and filter '+D.category+' configurations, then open a product to see its specification table.'))+'</p>'+
+ '<form class="tools" id="tools"><label class="fld grow">Search<input type="search" id="q" data-f="q" placeholder="Search by name, use or specification" value="'+esc(q.q||'')+'"></label>'+
+ (C.length?'<label class="fld">Category<select data-f="cat"><option value="">All categories</option>'+C.map(function(c){return '<option value="'+esc(c.id)+'"'+(q.cat===c.id?' selected':'')+'>'+esc(c.name)+'</option>';}).join('')+'</select></label>':'')+
+ F.map(function(f){return '<label class="fld">'+esc(f.label)+'<select data-f="a.'+esc(f.key)+'"><option value="">Any</option>'+uniq(f.key).map(function(v){return '<option value="'+esc(v)+'"'+(q['a.'+f.key]===v?' selected':'')+'>'+esc(v)+'</option>';}).join('')+'</select></label>';}).join('')+
+ '<button type="button" class="btn ghost" data-reset>Reset</button></form>'+
+ '<p id="count" class="count" role="status" aria-live="polite"></p><div id="results" class="grid"></div>'+
+ '<div id="empty" class="empty" hidden><p>No products match these filters.</p><button type="button" class="btn" data-reset>Clear filters</button></div></div></main>'+footer();
+}
+function bindProducts(){
+ var tools=document.getElementById('tools');if(!tools)return;
+ var ctrls=[].slice.call(tools.querySelectorAll('[data-f]'));
+ function apply(){
+  var st={};ctrls.forEach(function(c){st[c.getAttribute('data-f')]=c.value.trim();});
+  var text=(st.q||'').toLowerCase();
+  var list=P.filter(function(p){
+   if(st.cat&&p.category!==st.cat)return false;
+   for(var i=0;i<F.length;i++){var want=st['a.'+F[i].key];if(want&&attr(p,F[i].key)!==want)return false;}
+   if(text){var hay=[p.name,p.summary,catName(p.category)].concat(Object.keys(p.attrs||{}).map(function(k){return p.attrs[k];}),(p.specs||[]).map(function(s){return s.join(' ');}),p.applications||[]).join(' ').toLowerCase();if(hay.indexOf(text)<0)return false;}
+   return true;
+  });
+  document.getElementById('results').innerHTML=list.map(card).join('');
+  document.getElementById('count').textContent='Showing '+list.length+' of '+P.length+' product'+(P.length===1?'':'s');
+  document.getElementById('empty').hidden=list.length!==0;
+  try{history.replaceState(null,'',location.pathname+location.search+href('products',st));}catch(e){}
+ }
+ tools.addEventListener('input',apply);tools.addEventListener('change',apply);
+ tools.addEventListener('submit',function(e){e.preventDefault();});
+ document.getElementById('main').addEventListener('click',function(e){if(e.target.closest('[data-reset]')){ctrls.forEach(function(c){c.value='';});apply();document.getElementById('q').focus();}});
+ apply();
+}
+
+function viewProduct(p){
+ var rel=A.filter(function(a){return (a.related||[]).indexOf(p.id)>=0;});
+ var attrs=F.map(function(f){return [f.label,attr(p,f.key)];});
+ var rows=attrs.concat(p.specs||[]).map(function(r){return '<tr><th scope="row">'+esc(r[0])+'</th><td>'+val(r[1])+'</td></tr>';}).join('');
+ return header('products')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / <a href="#/products">Products</a> / '+esc(p.name)+'</p>'+
+ (catName(p.category)?'<div class="eyebrow">'+esc(catName(p.category))+'</div>':'')+'<h1>'+esc(p.name)+'</h1><p class="lead">'+esc(p.summary)+'</p>'+
+ '<div class="actions" style="margin-bottom:2rem"><a class="btn" id="rfqLink" href="'+href('contact',{product:p.id})+'">Request a quote for this product</a><a class="btn ghost" href="#/products">Back to products</a></div>'+
+ '<div class="two"><div><h2>Specifications</h2><div class="tableWrap"><table id="specs"><tbody>'+rows+'</tbody></table></div>'+
+ '<p class="note" style="margin-top:.8rem">'+esc(p.specNote||D.specNote||('Values marked "'+TBC+'" have not been verified and must be confirmed before ordering.'))+'</p></div>'+
+ '<div><div class="panel"><h3>Applications</h3><ul class="plain" id="apps">'+(p.applications||[]).map(function(a){return '<li>'+esc(a)+'</li>';}).join('')+'</ul></div>'+
+ (rel.length?'<div class="panel"><h3>Related guides</h3><ul class="plain">'+rel.map(function(a){return '<li><a href="'+href('article/'+encodeURIComponent(a.slug))+'">'+esc(a.title)+'</a></li>';}).join('')+'</ul></div>':'')+
+ '</div></div></div></main>'+footer();
+}
+
+function viewAbout(){
+ var caps=(CO.capabilities||[]), certs=(CO.certificates||[]);
+ function st(s){return s==='verified'?'<span class="badge">Verified</span>':'<span class="badge pending">Pending verification</span>';}
+ return header('about')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / About</p><h1>About '+esc(D.brand)+'</h1>'+
+ '<section id="company" class="block"><h2>Company</h2><div class="article">'+(CO.about&&CO.about.length?paras(CO.about):'<p class="tbc">Company profile to be provided.</p>')+'</div></section>'+
+ '<section id="factory" class="block"><h2>Factory capability</h2>'+(caps.length?'<div class="grid">'+caps.map(function(c){return '<div class="card"><strong>'+esc(c.title)+'</strong><small>'+val(c.text)+'</small>'+st(c.status)+'</div>';}).join('')+'</div>':'<p class="tbc">Factory information to be provided. Nothing is shown until it can be verified.</p>')+'</section>'+
+ '<section id="certificates" class="block"><h2>Certificates</h2>'+(certs.length?'<div class="grid">'+certs.map(function(c){return '<div class="card"><strong>'+esc(c.name)+'</strong><small>'+val(c.note)+'</small>'+st(c.status)+'</div>';}).join('')+'</div>':'<p class="tbc">No certificates are shown in this preview. Certificates are added only after the documents have been provided and verified.</p>')+'</section>'+
+ '</div></main>'+footer();
+}
+
+function viewContact(q){
+ var pre=prod(q.product||'');
+ return header('contact')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / Contact</p><h1>Request a quote</h1><p class="lead">'+esc(D.contactIntro||'Complete the form to prepare an inquiry draft. In this preview the draft is downloaded to your device and nothing is sent.')+'</p>'+
+ '<div class="two" style="margin-top:1.6rem"><div class="panel"><form class="rfq" id="rfq" novalidate>'+
+ '<label class="fld">Product<select name="product" required>'+(pre?'':'<option value="">Select a product</option>')+P.map(function(p){return '<option value="'+esc(p.id)+'"'+(pre&&pre.id===p.id?' selected':'')+'>'+esc(p.name)+'</option>';}).join('')+'</select></label>'+
+ '<div class="row"><label class="fld">Quantity<input name="quantity" type="number" min="1" step="1" inputmode="numeric" required placeholder="e.g. 200"></label><label class="fld">Unit<input name="unit" maxlength="20" value="'+esc(D.inquiryUnit||'pcs')+'"></label></div>'+
+ IF.map(function(f){return '<label class="fld">'+esc(f.label)+'<input name="f_'+esc(f.key)+'" maxlength="120" placeholder="'+esc(f.placeholder||'Optional')+'"></label>';}).join('')+
+ '<label class="fld">Work email (optional)<input name="email" type="email" maxlength="120" autocomplete="email"></label>'+
+ '<label class="fld">Project notes<textarea name="notes" rows="3" maxlength="600"></textarea></label>'+
+ '<button class="btn" type="submit">Download inquiry draft</button><p class="note" style="margin:0">Preview only · the draft is saved to your device. No inquiry is sent and no data leaves this page.</p><p class="status" id="rfqStatus" role="status" aria-live="polite"></p></form></div>'+
+ '<div><div class="panel" id="contactDetails"><h3>Contact details</h3><div class="tableWrap" style="border:0"><table><tbody>'+
+ '<tr><th scope="row">Company</th><td>'+val(CT.company||D.brand)+'</td></tr><tr><th scope="row">Email</th><td>'+val(CT.email)+'</td></tr><tr><th scope="row">Phone</th><td>'+val(CT.phone)+'</td></tr><tr><th scope="row">Address</th><td>'+val(CT.address)+'</td></tr><tr><th scope="row">Hours</th><td>'+val(CT.hours)+'</td></tr></tbody></table></div>'+
+ (CT.note?'<p class="note" style="margin:.8rem 0 0">'+esc(CT.note)+'</p>':'')+'</div>'+
+ '<div class="panel" id="mapModule"><h3>Location</h3><div class="map">'+esc(CT.mapNote||(blank(CT.address)?'Map placeholder · address to be provided and verified':'Map placeholder · embed the verified address at launch'))+'</div></div></div></div></div></main>'+footer();
+}
+function bindContact(){
+ var form=document.getElementById('rfq');if(!form)return;
+ form.addEventListener('submit',function(e){
+  e.preventDefault();var f=new FormData(form),status=document.getElementById('rfqStatus');
+  var p=prod(f.get('product')),qty=String(f.get('quantity')||'').trim();
+  if(!p){status.textContent='Select a product.';form.elements.product.focus();return;}
+  if(!/^[1-9]\d*$/.test(qty)){status.textContent='Enter a whole-number quantity.';form.elements.quantity.focus();return;}
+  var lines=['INQUIRY DRAFT - NOT SENT','Site: '+D.brand+' ('+D.category+')','Preview version: '+(M.version||''),'','Product: '+p.name,'Quantity: '+qty+' '+String(f.get('unit')||'').trim()];
+  IF.forEach(function(x){var v=String(f.get('f_'+x.key)||'').trim();if(v)lines.push(x.label+': '+v);});
+  var email=String(f.get('email')||'').trim(),notes=String(f.get('notes')||'').trim();
+  if(email)lines.push('Email: '+email);if(notes)lines.push('Notes: '+notes);
+  lines.push('','Created: '+new Date().toISOString());
+  var text=lines.join('\n');window.__site.lastDraft=text;
+  var url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));var a=document.createElement('a');a.href=url;a.download='inquiry-draft-'+(M.slug||'site')+'.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url);},3000);
+  status.textContent='Draft downloaded. No inquiry was sent.';
+ });
+}
+
+function viewArticles(){
+ return header('articles')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / Articles</p><h1>Articles</h1><p class="lead">'+esc(D.articlesIntro||'Selection, application and purchasing guides.')+'</p><div class="grid" id="articleList" style="margin-top:1.4rem">'+A.map(articleCard).join('')+'</div></div></main>'+footer();
+}
+function viewArticle(a){
+ var rel=(a.related||[]).map(prod).filter(Boolean);
+ return header('articles')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / <a href="#/articles">Articles</a> / '+esc(a.title)+'</p><article class="article"><div class="eyebrow">'+esc(a.kind||'Guide')+'</div><h1>'+esc(a.title)+'</h1><p class="lead">'+esc(a.summary)+'</p><div id="articleBody">'+paras(a.body)+'</div></article>'+
+ (rel.length?'<section class="block" style="margin-top:2rem"><h2>Related products</h2><div class="grid" id="related">'+rel.map(card).join('')+'</div></section>':'')+
+ '<p style="margin-top:2rem"><a class="btn ghost" href="#/articles">All articles</a></p></div></main>'+footer();
+}
+function viewLaunch(){
+ return header('')+'<main id="main" tabindex="-1"><div class="wrap page"><p class="crumb"><a href="#/">Home</a> / Launch Recommendations</p><h1>Launch Recommendations</h1><p class="lead">Recommendations only. These items are not completed by this preview and must be planned before the site goes live.</p><div class="recs" id="recs" style="margin-top:1.4rem">'+LAUNCH.map(function(g){return '<div class="panel"><h2>'+esc(g.title)+'</h2><ul class="plain">'+(g.items||[]).map(function(i){return '<li>'+esc(i)+'</li>';}).join('')+'</ul></div>';}).join('')+'</div></div></main>'+footer();
+}
+
+function route(){
+ var r=parse(),s=r.seg,html,title=D.brand+' | '+D.category,after=null;
+ if(s[0]==='products'){html=viewProducts(r.q);title='Products | '+D.brand;after=bindProducts;}
+ else if(s[0]==='product'&&prod(s[1])){var p=prod(s[1]);html=viewProduct(p);title=p.name+' | '+D.brand;}
+ else if(s[0]==='about'){html=viewAbout();title='About | '+D.brand;}
+ else if(s[0]==='contact'){html=viewContact(r.q);title='Request a quote | '+D.brand;after=bindContact;}
+ else if(s[0]==='articles'){html=viewArticles();title='Articles | '+D.brand;}
+ else if(s[0]==='article'&&A.find(function(a){return a.slug===s[1];})){var a=A.find(function(x){return x.slug===s[1];});html=viewArticle(a);title=a.title+' | '+D.brand;}
+ else if(s[0]==='launch'){html=viewLaunch();title='Launch Recommendations | '+D.brand;}
+ else{html=viewHome();}
+ app.innerHTML=html;document.title=title;app.setAttribute('data-route',s[0]||'home');
+ if(after)after();
+ window.scrollTo(0,0);
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-menu]');
+ if(b){var n=document.getElementById('nav');var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');}
+});
+window.__site={data:D,lastDraft:null};
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+repo=eldecimoseptimozorro-star/industry-site-previews
+branch=main
+path=sites/stainless-steel-weld-neck-flanges-demo
+stamp=20261215T152843Z-5efcdf18
+sha256=6afb964894473e0880a0abb3c44428cb06f5cc16407a8371b3e58b941de2b2f0
